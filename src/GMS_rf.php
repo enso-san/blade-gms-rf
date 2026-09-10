@@ -28,6 +28,7 @@ enum GMS_rf: string
     case _24FPS_SELECT = 'GMS_rf-24fps_select';
     case _24MP = 'GMS_rf-24mp';
     case _2D = 'GMS_rf-2d';
+    case _2D_2 = 'GMS_rf-2d_2';
     case _2K = 'GMS_rf-2k';
     case _2K_PLUS = 'GMS_rf-2k_plus';
     case _2MP = 'GMS_rf-2mp';
@@ -35,6 +36,7 @@ enum GMS_rf: string
     case _30FPS_SELECT = 'GMS_rf-30fps_select';
     case _360 = 'GMS_rf-360';
     case _3D = 'GMS_rf-3d';
+    case _3D_2 = 'GMS_rf-3d_2';
     case _3D_ROTATION = 'GMS_rf-3d_rotation';
     case _3G_MOBILEDATA = 'GMS_rf-3g_mobiledata';
     case _3G_MOBILEDATA_BADGE = 'GMS_rf-3g_mobiledata_badge';
@@ -247,6 +249,7 @@ enum GMS_rf: string
     case APP_PROMO = 'GMS_rf-app_promo';
     case APP_REGISTRATION = 'GMS_rf-app_registration';
     case APP_SHORTCUT = 'GMS_rf-app_shortcut';
+    case APP_SPARK = 'GMS_rf-app_spark';
     case APPAREL = 'GMS_rf-apparel';
     case APPROVAL = 'GMS_rf-approval';
     case APPROVAL_DELEGATION = 'GMS_rf-approval_delegation';
@@ -341,6 +344,7 @@ enum GMS_rf: string
     case ATTACHMENT = 'GMS_rf-attachment';
     case ATTRACTIONS = 'GMS_rf-attractions';
     case ATTRIBUTION = 'GMS_rf-attribution';
+    case AUDIO_CAPTURE = 'GMS_rf-audio_capture';
     case AUDIO_DESCRIPTION = 'GMS_rf-audio_description';
     case AUDIO_FILE = 'GMS_rf-audio_file';
     case AUDIO_VIDEO_RECEIVER = 'GMS_rf-audio_video_receiver';
@@ -465,12 +469,18 @@ enum GMS_rf: string
     case BATTERY_ANDROID_SHIELD = 'GMS_rf-battery_android_shield';
     case BATTERY_CHANGE = 'GMS_rf-battery_change';
     case BATTERY_CHARGING_20 = 'GMS_rf-battery_charging_20';
+    case BATTERY_CHARGING_20_2 = 'GMS_rf-battery_charging_20_2';
     case BATTERY_CHARGING_30 = 'GMS_rf-battery_charging_30';
+    case BATTERY_CHARGING_30_2 = 'GMS_rf-battery_charging_30_2';
     case BATTERY_CHARGING_50 = 'GMS_rf-battery_charging_50';
+    case BATTERY_CHARGING_50_2 = 'GMS_rf-battery_charging_50_2';
     case BATTERY_CHARGING_60 = 'GMS_rf-battery_charging_60';
+    case BATTERY_CHARGING_60_2 = 'GMS_rf-battery_charging_60_2';
     case BATTERY_CHARGING_80 = 'GMS_rf-battery_charging_80';
+    case BATTERY_CHARGING_80_2 = 'GMS_rf-battery_charging_80_2';
     case BATTERY_CHARGING_90 = 'GMS_rf-battery_charging_90';
     case BATTERY_CHARGING_FULL = 'GMS_rf-battery_charging_full';
+    case BATTERY_CHARGING_FULL_2 = 'GMS_rf-battery_charging_full_2';
     case BATTERY_ERROR = 'GMS_rf-battery_error';
     case BATTERY_FULL = 'GMS_rf-battery_full';
     case BATTERY_FULL_ALT = 'GMS_rf-battery_full_alt';
@@ -506,10 +516,13 @@ enum GMS_rf: string
     case BIKE_LANE = 'GMS_rf-bike_lane';
     case BIKE_SCOOTER = 'GMS_rf-bike_scooter';
     case BIOTECH = 'GMS_rf-biotech';
+    case BITBUCKET = 'GMS_rf-bitbucket';
     case BLANKET = 'GMS_rf-blanket';
     case BLENDER = 'GMS_rf-blender';
     case BLIND = 'GMS_rf-blind';
     case BLINDS = 'GMS_rf-blinds';
+    case BLINDS_2 = 'GMS_rf-blinds_2';
+    case BLINDS_2_CLOSED = 'GMS_rf-blinds_2_closed';
     case BLINDS_CLOSED = 'GMS_rf-blinds_closed';
     case BLOCK = 'GMS_rf-block';
     case BLOOD_PRESSURE = 'GMS_rf-blood_pressure';
@@ -530,6 +543,7 @@ enum GMS_rf: string
     case BODY_FAT = 'GMS_rf-body_fat';
     case BODY_SYSTEM = 'GMS_rf-body_system';
     case BOLT = 'GMS_rf-bolt';
+    case BOLT_BOOST = 'GMS_rf-bolt_boost';
     case BOMB = 'GMS_rf-bomb';
     case BOOK = 'GMS_rf-book';
     case BOOK_2 = 'GMS_rf-book_2';
@@ -616,10 +630,12 @@ enum GMS_rf: string
     case BUG_REPORT = 'GMS_rf-bug_report';
     case BUILD = 'GMS_rf-build';
     case BUILD_CIRCLE = 'GMS_rf-build_circle';
+    case BULLET_CHART = 'GMS_rf-bullet_chart';
     case BUNGALOW = 'GMS_rf-bungalow';
     case BURST_MODE = 'GMS_rf-burst_mode';
     case BUS_ALERT = 'GMS_rf-bus_alert';
     case BUS_MAP_PIN = 'GMS_rf-bus_map_pin';
+    case BUS_MAP_PIN_2 = 'GMS_rf-bus_map_pin_2';
     case BUS_RAILWAY = 'GMS_rf-bus_railway';
     case BUSINESS_CENTER = 'GMS_rf-business_center';
     case BUSINESS_CHIP = 'GMS_rf-business_chip';
@@ -691,11 +707,14 @@ enum GMS_rf: string
     case CAR_FAN_MID_LOW_RIGHT = 'GMS_rf-car_fan_mid_low_right';
     case CAR_FAN_MID_RIGHT = 'GMS_rf-car_fan_mid_right';
     case CAR_FAN_RECIRCULATE = 'GMS_rf-car_fan_recirculate';
+    case CAR_FAN_RECIRCULATE_2 = 'GMS_rf-car_fan_recirculate_2';
     case CAR_GEAR = 'GMS_rf-car_gear';
     case CAR_LOCK = 'GMS_rf-car_lock';
     case CAR_MIRROR_HEAT = 'GMS_rf-car_mirror_heat';
     case CAR_RENTAL = 'GMS_rf-car_rental';
     case CAR_REPAIR = 'GMS_rf-car_repair';
+    case CAR_SEAT_OFF = 'GMS_rf-car_seat_off';
+    case CAR_SPARK = 'GMS_rf-car_spark';
     case CAR_TAG = 'GMS_rf-car_tag';
     case CARD_MEMBERSHIP = 'GMS_rf-card_membership';
     case CARD_TRAVEL = 'GMS_rf-card_travel';
@@ -747,6 +766,7 @@ enum GMS_rf: string
     case CHAT_PASTE_GO = 'GMS_rf-chat_paste_go';
     case CHAT_PASTE_GO_2 = 'GMS_rf-chat_paste_go_2';
     case CHECK = 'GMS_rf-check';
+    case CHECK_ALERT = 'GMS_rf-check_alert';
     case CHECK_BOX = 'GMS_rf-check_box';
     case CHECK_BOX_OUTLINE_BLANK = 'GMS_rf-check_box_outline_blank';
     case CHECK_CIRCLE = 'GMS_rf-check_circle';
@@ -839,6 +859,7 @@ enum GMS_rf: string
     case CODE = 'GMS_rf-code';
     case CODE_BLOCKS = 'GMS_rf-code_blocks';
     case CODE_OFF = 'GMS_rf-code_off';
+    case CODE_XML = 'GMS_rf-code_xml';
     case COFFEE = 'GMS_rf-coffee';
     case COFFEE_MAKER = 'GMS_rf-coffee_maker';
     case COGNITION = 'GMS_rf-cognition';
@@ -934,11 +955,14 @@ enum GMS_rf: string
     case CREDIT_CARD_GEAR = 'GMS_rf-credit_card_gear';
     case CREDIT_CARD_HEART = 'GMS_rf-credit_card_heart';
     case CREDIT_CARD_OFF = 'GMS_rf-credit_card_off';
+    case CREDIT_CARD_SPARK = 'GMS_rf-credit_card_spark';
     case CREDIT_SCORE = 'GMS_rf-credit_score';
     case CRIB = 'GMS_rf-crib';
     case CRISIS_ALERT = 'GMS_rf-crisis_alert';
     case CROP = 'GMS_rf-crop';
     case CROP_16_9 = 'GMS_rf-crop_16_9';
+    case CROP_21_9 = 'GMS_rf-crop_21_9';
+    case CROP_2_3 = 'GMS_rf-crop_2_3';
     case CROP_3_2 = 'GMS_rf-crop_3_2';
     case CROP_5_4 = 'GMS_rf-crop_5_4';
     case CROP_7_5 = 'GMS_rf-crop_7_5';
@@ -974,6 +998,7 @@ enum GMS_rf: string
     case DARK_MODE = 'GMS_rf-dark_mode';
     case DASHBOARD = 'GMS_rf-dashboard';
     case DASHBOARD_2 = 'GMS_rf-dashboard_2';
+    case DASHBOARD_2_ADD = 'GMS_rf-dashboard_2_add';
     case DASHBOARD_2_EDIT = 'GMS_rf-dashboard_2_edit';
     case DASHBOARD_2_GEAR = 'GMS_rf-dashboard_2_gear';
     case DASHBOARD_CUSTOMIZE = 'GMS_rf-dashboard_customize';
@@ -1097,6 +1122,7 @@ enum GMS_rf: string
     case DISCOVER_TUNE = 'GMS_rf-discover_tune';
     case DISHWASHER = 'GMS_rf-dishwasher';
     case DISHWASHER_GEN = 'GMS_rf-dishwasher_gen';
+    case DISPLAY_ADD = 'GMS_rf-display_add';
     case DISPLAY_EXTERNAL_INPUT = 'GMS_rf-display_external_input';
     case DISPLAY_SETTINGS = 'GMS_rf-display_settings';
     case DISTANCE = 'GMS_rf-distance';
@@ -1122,6 +1148,7 @@ enum GMS_rf: string
     case DOMAIN = 'GMS_rf-domain';
     case DOMAIN_ADD = 'GMS_rf-domain_add';
     case DOMAIN_DISABLED = 'GMS_rf-domain_disabled';
+    case DOMAIN_DISABLED_CHECK = 'GMS_rf-domain_disabled_check';
     case DOMAIN_VERIFICATION = 'GMS_rf-domain_verification';
     case DOMAIN_VERIFICATION_OFF = 'GMS_rf-domain_verification_off';
     case DOMINO_MASK = 'GMS_rf-domino_mask';
@@ -1160,11 +1187,14 @@ enum GMS_rf: string
     case DRIVE_FILE_MOVE = 'GMS_rf-drive_file_move';
     case DRIVE_FILE_MOVE_OUTLINE = 'GMS_rf-drive_file_move_outline';
     case DRIVE_FILE_MOVE_RTL = 'GMS_rf-drive_file_move_rtl';
+    case DRIVE_FILE_RENAME = 'GMS_rf-drive_file_rename';
     case DRIVE_FILE_RENAME_OUTLINE = 'GMS_rf-drive_file_rename_outline';
     case DRIVE_FOLDER_UPLOAD = 'GMS_rf-drive_folder_upload';
+    case DRIVE_FUSIONTABLE = 'GMS_rf-drive_fusiontable';
     case DRONE = 'GMS_rf-drone';
     case DRONE_2 = 'GMS_rf-drone_2';
     case DROPDOWN = 'GMS_rf-dropdown';
+    case DROPDOWN_MENU = 'GMS_rf-dropdown_menu';
     case DROPPER_EYE = 'GMS_rf-dropper_eye';
     case DRY = 'GMS_rf-dry';
     case DRY_CLEANING = 'GMS_rf-dry_cleaning';
@@ -1317,6 +1347,7 @@ enum GMS_rf: string
     case EYEGLASSES = 'GMS_rf-eyeglasses';
     case EYEGLASSES_2 = 'GMS_rf-eyeglasses_2';
     case EYEGLASSES_2_SOUND = 'GMS_rf-eyeglasses_2_sound';
+    case EYEGLASSES_3 = 'GMS_rf-eyeglasses_3';
     case FACE = 'GMS_rf-face';
     case FACE_2 = 'GMS_rf-face_2';
     case FACE_3 = 'GMS_rf-face_3';
@@ -1416,6 +1447,7 @@ enum GMS_rf: string
     case FIND_REPLACE = 'GMS_rf-find_replace';
     case FINGERPRINT = 'GMS_rf-fingerprint';
     case FINGERPRINT_OFF = 'GMS_rf-fingerprint_off';
+    case FIRE_CHECK = 'GMS_rf-fire_check';
     case FIRE_EXTINGUISHER = 'GMS_rf-fire_extinguisher';
     case FIRE_HYDRANT = 'GMS_rf-fire_hydrant';
     case FIRE_TRUCK = 'GMS_rf-fire_truck';
@@ -1448,6 +1480,7 @@ enum GMS_rf: string
     case FLIGHT = 'GMS_rf-flight';
     case FLIGHT_CLASS = 'GMS_rf-flight_class';
     case FLIGHT_LAND = 'GMS_rf-flight_land';
+    case FLIGHT_SPARK = 'GMS_rf-flight_spark';
     case FLIGHT_TAKEOFF = 'GMS_rf-flight_takeoff';
     case FLIGHTS_AND_HOTELS = 'GMS_rf-flights_and_hotels';
     case FLIGHTSMODE = 'GMS_rf-flightsmode';
@@ -1502,6 +1535,7 @@ enum GMS_rf: string
     case FOOTPRINT = 'GMS_rf-footprint';
     case FOR_YOU = 'GMS_rf-for_you';
     case FOREST = 'GMS_rf-forest';
+    case FORK_CHART = 'GMS_rf-fork_chart';
     case FORK_LEFT = 'GMS_rf-fork_left';
     case FORK_RIGHT = 'GMS_rf-fork_right';
     case FORK_SPOON = 'GMS_rf-fork_spoon';
@@ -1581,6 +1615,7 @@ enum GMS_rf: string
     case FRAME_PERSON_OFF = 'GMS_rf-frame_person_off';
     case FRAME_RELOAD = 'GMS_rf-frame_reload';
     case FRAME_SOURCE = 'GMS_rf-frame_source';
+    case FRAME_SPARK = 'GMS_rf-frame_spark';
     case FREE_CANCELLATION = 'GMS_rf-free_cancellation';
     case FRONT_HAND = 'GMS_rf-front_hand';
     case FRONT_LOADER = 'GMS_rf-front_loader';
@@ -1625,6 +1660,7 @@ enum GMS_rf: string
     case GARAGE = 'GMS_rf-garage';
     case GARAGE_CHECK = 'GMS_rf-garage_check';
     case GARAGE_DOOR = 'GMS_rf-garage_door';
+    case GARAGE_DOOR_OPEN = 'GMS_rf-garage_door_open';
     case GARAGE_HOME = 'GMS_rf-garage_home';
     case GARAGE_MONEY = 'GMS_rf-garage_money';
     case GARDEN_CART = 'GMS_rf-garden_cart';
@@ -1643,12 +1679,14 @@ enum GMS_rf: string
     case GIF_BOX = 'GMS_rf-gif_box';
     case GIRL = 'GMS_rf-girl';
     case GITE = 'GMS_rf-gite';
+    case GITLAB = 'GMS_rf-gitlab';
     case GLASS_CUP = 'GMS_rf-glass_cup';
     case GLOBE = 'GMS_rf-globe';
     case GLOBE_2_CANCEL = 'GMS_rf-globe_2_cancel';
     case GLOBE_2_QUESTION = 'GMS_rf-globe_2_question';
     case GLOBE_ASIA = 'GMS_rf-globe_asia';
     case GLOBE_BOOK = 'GMS_rf-globe_book';
+    case GLOBE_CLOCK = 'GMS_rf-globe_clock';
     case GLOBE_LOCATION_PIN = 'GMS_rf-globe_location_pin';
     case GLOBE_UK = 'GMS_rf-globe_uk';
     case GLUCOSE = 'GMS_rf-glucose';
@@ -1682,6 +1720,7 @@ enum GMS_rf: string
     case GRID_4X4 = 'GMS_rf-grid_4x4';
     case GRID_GOLDENRATIO = 'GMS_rf-grid_goldenratio';
     case GRID_GUIDES = 'GMS_rf-grid_guides';
+    case GRID_LAYOUT_SIDE = 'GMS_rf-grid_layout_side';
     case GRID_OFF = 'GMS_rf-grid_off';
     case GRID_ON = 'GMS_rf-grid_on';
     case GRID_VIEW = 'GMS_rf-grid_view';
@@ -1774,6 +1813,7 @@ enum GMS_rf: string
     case HIGH_CHAIR = 'GMS_rf-high_chair';
     case HIGH_DENSITY = 'GMS_rf-high_density';
     case HIGH_QUALITY = 'GMS_rf-high_quality';
+    case HIGH_QUALITY_OFF = 'GMS_rf-high_quality_off';
     case HIGH_RES = 'GMS_rf-high_res';
     case HIGHLIGHT = 'GMS_rf-highlight';
     case HIGHLIGHT_KEYBOARD_FOCUS = 'GMS_rf-highlight_keyboard_focus';
@@ -1807,6 +1847,7 @@ enum GMS_rf: string
     case HOME_REPAIR_SERVICE = 'GMS_rf-home_repair_service';
     case HOME_SPEAKER = 'GMS_rf-home_speaker';
     case HOME_STORAGE = 'GMS_rf-home_storage';
+    case HOME_STORAGE_GEAR = 'GMS_rf-home_storage_gear';
     case HOME_WORK = 'GMS_rf-home_work';
     case HORIZONTAL_ALIGN_CENTER = 'GMS_rf-horizontal_align_center';
     case HORIZONTAL_ALIGN_LEFT = 'GMS_rf-horizontal_align_left';
@@ -1853,6 +1894,7 @@ enum GMS_rf: string
     case ICE_SKATING = 'GMS_rf-ice_skating';
     case ICECREAM = 'GMS_rf-icecream';
     case ID_CARD = 'GMS_rf-id_card';
+    case ID_CARD_2 = 'GMS_rf-id_card_2';
     case IDENTITY_AWARE_PROXY = 'GMS_rf-identity_aware_proxy';
     case IDENTITY_PLATFORM = 'GMS_rf-identity_platform';
     case IFL = 'GMS_rf-ifl';
@@ -1887,6 +1929,7 @@ enum GMS_rf: string
     case INK_ERASER_OFF = 'GMS_rf-ink_eraser_off';
     case INK_HIGHLIGHTER = 'GMS_rf-ink_highlighter';
     case INK_HIGHLIGHTER_MOVE = 'GMS_rf-ink_highlighter_move';
+    case INK_HIGHLIGHTER_OFF = 'GMS_rf-ink_highlighter_off';
     case INK_MARKER = 'GMS_rf-ink_marker';
     case INK_PEN = 'GMS_rf-ink_pen';
     case INK_SELECTION = 'GMS_rf-ink_selection';
@@ -1915,6 +1958,7 @@ enum GMS_rf: string
     case JAPANESE_CURRY = 'GMS_rf-japanese_curry';
     case JAPANESE_FLAG = 'GMS_rf-japanese_flag';
     case JAVASCRIPT = 'GMS_rf-javascript';
+    case JEWELRY = 'GMS_rf-jewelry';
     case JOIN = 'GMS_rf-join';
     case JOIN_FULL = 'GMS_rf-join_full';
     case JOIN_INNER = 'GMS_rf-join_inner';
@@ -2026,12 +2070,15 @@ enum GMS_rf: string
     case LIFT_TO_TALK = 'GMS_rf-lift_to_talk';
     case LIGHT = 'GMS_rf-light';
     case LIGHT_GROUP = 'GMS_rf-light_group';
+    case LIGHT_GROUP_2 = 'GMS_rf-light_group_2';
     case LIGHT_MODE = 'GMS_rf-light_mode';
+    case LIGHT_MODE_AUTO = 'GMS_rf-light_mode_auto';
     case LIGHT_OFF = 'GMS_rf-light_off';
     case LIGHTBULB = 'GMS_rf-lightbulb';
     case LIGHTBULB_2 = 'GMS_rf-lightbulb_2';
     case LIGHTBULB_CIRCLE = 'GMS_rf-lightbulb_circle';
     case LIGHTNING_STAND = 'GMS_rf-lightning_stand';
+    case LIGHTSTRIP = 'GMS_rf-lightstrip';
     case LINE_AXIS = 'GMS_rf-line_axis';
     case LINE_CURVE = 'GMS_rf-line_curve';
     case LINE_END = 'GMS_rf-line_end';
@@ -2057,9 +2104,11 @@ enum GMS_rf: string
     case LIPS = 'GMS_rf-lips';
     case LIQUOR = 'GMS_rf-liquor';
     case LIST = 'GMS_rf-list';
+    case LIST_2 = 'GMS_rf-list_2';
     case LIST_ALT = 'GMS_rf-list_alt';
     case LIST_ALT_ADD = 'GMS_rf-list_alt_add';
     case LIST_ALT_CHECK = 'GMS_rf-list_alt_check';
+    case LIST_ARROW = 'GMS_rf-list_arrow';
     case LISTS = 'GMS_rf-lists';
     case LIVE_HELP = 'GMS_rf-live_help';
     case LIVE_TV = 'GMS_rf-live_tv';
@@ -2086,6 +2135,7 @@ enum GMS_rf: string
     case LOCAL_POST_OFFICE = 'GMS_rf-local_post_office';
     case LOCAL_SEE = 'GMS_rf-local_see';
     case LOCAL_SHIPPING = 'GMS_rf-local_shipping';
+    case LOCAL_SHIPPING_SPARK = 'GMS_rf-local_shipping_spark';
     case LOCAL_TAXI = 'GMS_rf-local_taxi';
     case LOCATION_AUTOMATION = 'GMS_rf-location_automation';
     case LOCATION_AWAY = 'GMS_rf-location_away';
@@ -2139,6 +2189,7 @@ enum GMS_rf: string
     case MAIL_LOCK = 'GMS_rf-mail_lock';
     case MAIL_OFF = 'GMS_rf-mail_off';
     case MAIL_SHIELD = 'GMS_rf-mail_shield';
+    case MAIL_SPARK = 'GMS_rf-mail_spark';
     case MALE = 'GMS_rf-male';
     case MAN = 'GMS_rf-man';
     case MAN_2 = 'GMS_rf-man_2';
@@ -2244,6 +2295,7 @@ enum GMS_rf: string
     case MOBILE_CHAT = 'GMS_rf-mobile_chat';
     case MOBILE_CHECK = 'GMS_rf-mobile_check';
     case MOBILE_CODE = 'GMS_rf-mobile_code';
+    case MOBILE_DOCK = 'GMS_rf-mobile_dock';
     case MOBILE_DOTS = 'GMS_rf-mobile_dots';
     case MOBILE_FRIENDLY = 'GMS_rf-mobile_friendly';
     case MOBILE_GEAR = 'GMS_rf-mobile_gear';
@@ -2355,6 +2407,7 @@ enum GMS_rf: string
     case MOVED_LOCATION = 'GMS_rf-moved_location';
     case MOVIE = 'GMS_rf-movie';
     case MOVIE_EDIT = 'GMS_rf-movie_edit';
+    case MOVIE_EDIT_OFF = 'GMS_rf-movie_edit_off';
     case MOVIE_FILTER = 'GMS_rf-movie_filter';
     case MOVIE_INFO = 'GMS_rf-movie_info';
     case MOVIE_OFF = 'GMS_rf-movie_off';
@@ -2620,6 +2673,7 @@ enum GMS_rf: string
     case PARTY_MODE = 'GMS_rf-party_mode';
     case PASSKEY = 'GMS_rf-passkey';
     case PASSPORT = 'GMS_rf-passport';
+    case PASSPORT_SPARK = 'GMS_rf-passport_spark';
     case PASSWORD = 'GMS_rf-password';
     case PASSWORD_2 = 'GMS_rf-password_2';
     case PASSWORD_2_OFF = 'GMS_rf-password_2_off';
@@ -2738,7 +2792,10 @@ enum GMS_rf: string
     case PIN = 'GMS_rf-pin';
     case PIN_DROP = 'GMS_rf-pin_drop';
     case PIN_END = 'GMS_rf-pin_end';
+    case PIN_HISTORY = 'GMS_rf-pin_history';
     case PIN_INVOKE = 'GMS_rf-pin_invoke';
+    case PIN_ROAD = 'GMS_rf-pin_road';
+    case PIN_ROAD_2 = 'GMS_rf-pin_road_2';
     case PINBOARD = 'GMS_rf-pinboard';
     case PINBOARD_UNREAD = 'GMS_rf-pinboard_unread';
     case PINCH = 'GMS_rf-pinch';
@@ -2938,6 +2995,7 @@ enum GMS_rf: string
     case REQUEST_PAGE = 'GMS_rf-request_page';
     case REQUEST_QUOTE = 'GMS_rf-request_quote';
     case RESET_BRIGHTNESS = 'GMS_rf-reset_brightness';
+    case RESET_COLORS = 'GMS_rf-reset_colors';
     case RESET_EXPOSURE = 'GMS_rf-reset_exposure';
     case RESET_FOCUS = 'GMS_rf-reset_focus';
     case RESET_IMAGE = 'GMS_rf-reset_image';
@@ -3042,6 +3100,7 @@ enum GMS_rf: string
     case SCREEN_ROTATION_UP = 'GMS_rf-screen_rotation_up';
     case SCREEN_SEARCH_DESKTOP = 'GMS_rf-screen_search_desktop';
     case SCREEN_SHARE = 'GMS_rf-screen_share';
+    case SCREEN_SPARK_PAUSE = 'GMS_rf-screen_spark_pause';
     case SCREENCAST = 'GMS_rf-screencast';
     case SCREENSHOT = 'GMS_rf-screenshot';
     case SCREENSHOT_FRAME = 'GMS_rf-screenshot_frame';
@@ -3069,8 +3128,10 @@ enum GMS_rf: string
     case SEAT_COOL_RIGHT = 'GMS_rf-seat_cool_right';
     case SEAT_HEAT_LEFT = 'GMS_rf-seat_heat_left';
     case SEAT_HEAT_RIGHT = 'GMS_rf-seat_heat_right';
+    case SEAT_READ = 'GMS_rf-seat_read';
     case SEAT_VENT_LEFT = 'GMS_rf-seat_vent_left';
     case SEAT_VENT_RIGHT = 'GMS_rf-seat_vent_right';
+    case SEAT_WINDOW = 'GMS_rf-seat_window';
     case SECURITY = 'GMS_rf-security';
     case SECURITY_KEY = 'GMS_rf-security_key';
     case SECURITY_UPDATE_GOOD = 'GMS_rf-security_update_good';
@@ -3086,6 +3147,7 @@ enum GMS_rf: string
     case SELF_CARE = 'GMS_rf-self_care';
     case SELF_IMPROVEMENT = 'GMS_rf-self_improvement';
     case SELL = 'GMS_rf-sell';
+    case SELL_CLOUD = 'GMS_rf-sell_cloud';
     case SEND = 'GMS_rf-send';
     case SEND_AND_ARCHIVE = 'GMS_rf-send_and_archive';
     case SEND_MONEY = 'GMS_rf-send_money';
@@ -3140,6 +3202,7 @@ enum GMS_rf: string
     case SETTINGS_PHOTO_CAMERA = 'GMS_rf-settings_photo_camera';
     case SETTINGS_POWER = 'GMS_rf-settings_power';
     case SETTINGS_REMOTE = 'GMS_rf-settings_remote';
+    case SETTINGS_SCREEN = 'GMS_rf-settings_screen';
     case SETTINGS_SEATING = 'GMS_rf-settings_seating';
     case SETTINGS_SLOW_MOTION = 'GMS_rf-settings_slow_motion';
     case SETTINGS_SUGGEST = 'GMS_rf-settings_suggest';
@@ -3149,6 +3212,8 @@ enum GMS_rf: string
     case SETTINGS_VOICE = 'GMS_rf-settings_voice';
     case SETTOP_COMPONENT = 'GMS_rf-settop_component';
     case SEVERE_COLD = 'GMS_rf-severe_cold';
+    case SHADES = 'GMS_rf-shades';
+    case SHADES_CLOSED = 'GMS_rf-shades_closed';
     case SHADOW = 'GMS_rf-shadow';
     case SHADOW_ADD = 'GMS_rf-shadow_add';
     case SHADOW_MINUS = 'GMS_rf-shadow_minus';
@@ -3166,11 +3231,13 @@ enum GMS_rf: string
     case SHELF_POSITION = 'GMS_rf-shelf_position';
     case SHELVES = 'GMS_rf-shelves';
     case SHIELD = 'GMS_rf-shield';
+    case SHIELD_CARD = 'GMS_rf-shield_card';
     case SHIELD_LOCK = 'GMS_rf-shield_lock';
     case SHIELD_LOCKED = 'GMS_rf-shield_locked';
     case SHIELD_MOON = 'GMS_rf-shield_moon';
     case SHIELD_PERSON = 'GMS_rf-shield_person';
     case SHIELD_QUESTION = 'GMS_rf-shield_question';
+    case SHIELD_RADAR = 'GMS_rf-shield_radar';
     case SHIELD_SPARK = 'GMS_rf-shield_spark';
     case SHIELD_TOGGLE = 'GMS_rf-shield_toggle';
     case SHIELD_WATCH = 'GMS_rf-shield_watch';
@@ -3202,6 +3269,7 @@ enum GMS_rf: string
     case SIDE_NAVIGATION = 'GMS_rf-side_navigation';
     case SIGN_LANGUAGE = 'GMS_rf-sign_language';
     case SIGN_LANGUAGE_2 = 'GMS_rf-sign_language_2';
+    case SIGN_LANGUAGE_OFF = 'GMS_rf-sign_language_off';
     case SIGNAL_CELLULAR_0_BAR = 'GMS_rf-signal_cellular_0_bar';
     case SIGNAL_CELLULAR_1_BAR = 'GMS_rf-signal_cellular_1_bar';
     case SIGNAL_CELLULAR_2_BAR = 'GMS_rf-signal_cellular_2_bar';
@@ -3211,6 +3279,7 @@ enum GMS_rf: string
     case SIGNAL_CELLULAR_ALT = 'GMS_rf-signal_cellular_alt';
     case SIGNAL_CELLULAR_ALT_1_BAR = 'GMS_rf-signal_cellular_alt_1_bar';
     case SIGNAL_CELLULAR_ALT_2_BAR = 'GMS_rf-signal_cellular_alt_2_bar';
+    case SIGNAL_CELLULAR_ALT_OFF = 'GMS_rf-signal_cellular_alt_off';
     case SIGNAL_CELLULAR_CONNECTED_NO_INTERNET_0_BAR = 'GMS_rf-signal_cellular_connected_no_internet_0_bar';
     case SIGNAL_CELLULAR_CONNECTED_NO_INTERNET_4_BAR = 'GMS_rf-signal_cellular_connected_no_internet_4_bar';
     case SIGNAL_CELLULAR_NODATA = 'GMS_rf-signal_cellular_nodata';
@@ -3228,7 +3297,9 @@ enum GMS_rf: string
     case SIGNPOST = 'GMS_rf-signpost';
     case SIM_CARD = 'GMS_rf-sim_card';
     case SIM_CARD_DOWNLOAD = 'GMS_rf-sim_card_download';
+    case SIM_CARD_LOCK = 'GMS_rf-sim_card_lock';
     case SIMULATION = 'GMS_rf-simulation';
+    case SINGLE_ARROW = 'GMS_rf-single_arrow';
     case SINGLE_BED = 'GMS_rf-single_bed';
     case SIP = 'GMS_rf-sip';
     case SIREN = 'GMS_rf-siren';
@@ -3266,9 +3337,11 @@ enum GMS_rf: string
     case SMOKING_ROOMS = 'GMS_rf-smoking_rooms';
     case SMS = 'GMS_rf-sms';
     case SMS_FAILED = 'GMS_rf-sms_failed';
+    case SNAIL = 'GMS_rf-snail';
     case SNIPPET_FOLDER = 'GMS_rf-snippet_folder';
     case SNOOZE = 'GMS_rf-snooze';
     case SNOWBOARDING = 'GMS_rf-snowboarding';
+    case SNOWFLAKE = 'GMS_rf-snowflake';
     case SNOWING = 'GMS_rf-snowing';
     case SNOWING_HEAVY = 'GMS_rf-snowing_heavy';
     case SNOWMOBILE = 'GMS_rf-snowmobile';
@@ -3286,6 +3359,7 @@ enum GMS_rf: string
     case SOUND_DETECTION_GLASS_BREAK = 'GMS_rf-sound_detection_glass_break';
     case SOUND_DETECTION_LOUD_SOUND = 'GMS_rf-sound_detection_loud_sound';
     case SOUND_SAMPLER = 'GMS_rf-sound_sampler';
+    case SOUNDBAR = 'GMS_rf-soundbar';
     case SOUP_KITCHEN = 'GMS_rf-soup_kitchen';
     case SOURCE_ENVIRONMENT = 'GMS_rf-source_environment';
     case SOURCE_NOTES = 'GMS_rf-source_notes';
@@ -3296,11 +3370,13 @@ enum GMS_rf: string
     case SPA = 'GMS_rf-spa';
     case SPACE_BAR = 'GMS_rf-space_bar';
     case SPACE_DASHBOARD = 'GMS_rf-space_dashboard';
+    case SPACE_DASHBOARD_2 = 'GMS_rf-space_dashboard_2';
     case SPATIAL_AUDIO = 'GMS_rf-spatial_audio';
     case SPATIAL_AUDIO_OFF = 'GMS_rf-spatial_audio_off';
     case SPATIAL_SPEAKER = 'GMS_rf-spatial_speaker';
     case SPATIAL_TRACKING = 'GMS_rf-spatial_tracking';
     case SPEAKER = 'GMS_rf-speaker';
+    case SPEAKER_2 = 'GMS_rf-speaker_2';
     case SPEAKER_GROUP = 'GMS_rf-speaker_group';
     case SPEAKER_NOTES = 'GMS_rf-speaker_notes';
     case SPEAKER_NOTES_OFF = 'GMS_rf-speaker_notes_off';
@@ -3308,6 +3384,7 @@ enum GMS_rf: string
     case SPECIAL_CHARACTER = 'GMS_rf-special_character';
     case SPECIFIC_GRAVITY = 'GMS_rf-specific_gravity';
     case SPEECH_TO_TEXT = 'GMS_rf-speech_to_text';
+    case SPEECH_TO_TEXT_2 = 'GMS_rf-speech_to_text_2';
     case SPEED = 'GMS_rf-speed';
     case SPEED_0_25 = 'GMS_rf-speed_0_25';
     case SPEED_0_2X = 'GMS_rf-speed_0_2x';
@@ -3322,10 +3399,14 @@ enum GMS_rf: string
     case SPEED_1_5X = 'GMS_rf-speed_1_5x';
     case SPEED_1_75 = 'GMS_rf-speed_1_75';
     case SPEED_1_7X = 'GMS_rf-speed_1_7x';
+    case SPEED_2 = 'GMS_rf-speed_2';
     case SPEED_2X = 'GMS_rf-speed_2x';
+    case SPEED_3 = 'GMS_rf-speed_3';
+    case SPEED_4 = 'GMS_rf-speed_4';
     case SPEED_CAMERA = 'GMS_rf-speed_camera';
     case SPELLCHECK = 'GMS_rf-spellcheck';
     case SPLIT_SCENE = 'GMS_rf-split_scene';
+    case SPLIT_SCENE_2 = 'GMS_rf-split_scene_2';
     case SPLIT_SCENE_DOWN = 'GMS_rf-split_scene_down';
     case SPLIT_SCENE_LEFT = 'GMS_rf-split_scene_left';
     case SPLIT_SCENE_RIGHT = 'GMS_rf-split_scene_right';
@@ -3405,6 +3486,7 @@ enum GMS_rf: string
     case STAY_CURRENT_PORTRAIT = 'GMS_rf-stay_current_portrait';
     case STAY_PRIMARY_LANDSCAPE = 'GMS_rf-stay_primary_landscape';
     case STAY_PRIMARY_PORTRAIT = 'GMS_rf-stay_primary_portrait';
+    case STEERING_WHEEL_COOL = 'GMS_rf-steering_wheel_cool';
     case STEERING_WHEEL_HEAT = 'GMS_rf-steering_wheel_heat';
     case STEP = 'GMS_rf-step';
     case STEP_INTO = 'GMS_rf-step_into';
@@ -3460,6 +3542,7 @@ enum GMS_rf: string
     case SUBTITLES_OFF = 'GMS_rf-subtitles_off';
     case SUBWAY = 'GMS_rf-subway';
     case SUBWAY_WALK = 'GMS_rf-subway_walk';
+    case SUBWOOFER = 'GMS_rf-subwoofer';
     case SUMMARIZE = 'GMS_rf-summarize';
     case SUNNY = 'GMS_rf-sunny';
     case SUNNY_SNOWING = 'GMS_rf-sunny_snowing';
@@ -3501,6 +3584,7 @@ enum GMS_rf: string
     case SWITCH_ACCOUNT = 'GMS_rf-switch_account';
     case SWITCH_CAMERA = 'GMS_rf-switch_camera';
     case SWITCH_LEFT = 'GMS_rf-switch_left';
+    case SWITCH_OFF = 'GMS_rf-switch_off';
     case SWITCH_RIGHT = 'GMS_rf-switch_right';
     case SWITCH_VIDEO = 'GMS_rf-switch_video';
     case SWITCHES = 'GMS_rf-switches';
@@ -3573,6 +3657,8 @@ enum GMS_rf: string
     case TEMPLE_HINDU = 'GMS_rf-temple_hindu';
     case TENANCY = 'GMS_rf-tenancy';
     case TERMINAL = 'GMS_rf-terminal';
+    case TERMINAL_2 = 'GMS_rf-terminal_2';
+    case TERMINAL_ADD = 'GMS_rf-terminal_add';
     case TEXT_AD = 'GMS_rf-text_ad';
     case TEXT_AD_OFF = 'GMS_rf-text_ad_off';
     case TEXT_COMPARE = 'GMS_rf-text_compare';
@@ -3632,6 +3718,8 @@ enum GMS_rf: string
     case TILE_LARGE = 'GMS_rf-tile_large';
     case TILE_MEDIUM = 'GMS_rf-tile_medium';
     case TILE_SMALL = 'GMS_rf-tile_small';
+    case TILT_ARROW_DOWN = 'GMS_rf-tilt_arrow_down';
+    case TILT_ARROW_UP = 'GMS_rf-tilt_arrow_up';
     case TIME_AUTO = 'GMS_rf-time_auto';
     case TIMELAPSE = 'GMS_rf-timelapse';
     case TIMELINE = 'GMS_rf-timeline';
@@ -3682,6 +3770,7 @@ enum GMS_rf: string
     case TOTAL_DISSOLVED_SOLIDS = 'GMS_rf-total_dissolved_solids';
     case TOUCH_APP = 'GMS_rf-touch_app';
     case TOUCH_DOUBLE = 'GMS_rf-touch_double';
+    case TOUCH_DOUBLE_2 = 'GMS_rf-touch_double_2';
     case TOUCH_LONG = 'GMS_rf-touch_long';
     case TOUCH_TRIPLE = 'GMS_rf-touch_triple';
     case TOUCHPAD_MOUSE = 'GMS_rf-touchpad_mouse';
@@ -3713,7 +3802,9 @@ enum GMS_rf: string
     case TRANSITION_PUSH = 'GMS_rf-transition_push';
     case TRANSITION_SLIDE = 'GMS_rf-transition_slide';
     case TRANSLATE = 'GMS_rf-translate';
+    case TRANSLATE_CC = 'GMS_rf-translate_cc';
     case TRANSLATE_INDIC = 'GMS_rf-translate_indic';
+    case TRANSLATE_SUBTITLES = 'GMS_rf-translate_subtitles';
     case TRANSPORTATION = 'GMS_rf-transportation';
     case TRAVEL = 'GMS_rf-travel';
     case TRAVEL_EXPLORE = 'GMS_rf-travel_explore';
@@ -3796,6 +3887,8 @@ enum GMS_rf: string
     case USER_ATTRIBUTES = 'GMS_rf-user_attributes';
     case VACCINES = 'GMS_rf-vaccines';
     case VACUUM = 'GMS_rf-vacuum';
+    case VACUUM_2 = 'GMS_rf-vacuum_2';
+    case VACUUM_2_ON = 'GMS_rf-vacuum_2_on';
     case VALVE = 'GMS_rf-valve';
     case VAPE_FREE = 'GMS_rf-vape_free';
     case VAPING_ROOMS = 'GMS_rf-vaping_rooms';
@@ -3822,6 +3915,8 @@ enum GMS_rf: string
     case VIDEO_CAMERA_FRONT_OFF = 'GMS_rf-video_camera_front_off';
     case VIDEO_CHAT = 'GMS_rf-video_chat';
     case VIDEO_FILE = 'GMS_rf-video_file';
+    case VIDEO_FRAME_COPY = 'GMS_rf-video_frame_copy';
+    case VIDEO_FRAME_SAVE = 'GMS_rf-video_frame_save';
     case VIDEO_LABEL = 'GMS_rf-video_label';
     case VIDEO_LIBRARY = 'GMS_rf-video_library';
     case VIDEO_SEARCH = 'GMS_rf-video_search';
@@ -3891,6 +3986,7 @@ enum GMS_rf: string
     case VR180_CREATE2D = 'GMS_rf-vr180_create2d';
     case VR180_CREATE2D_OFF = 'GMS_rf-vr180_create2d_off';
     case VRPANO = 'GMS_rf-vrpano';
+    case WALK_BIKE = 'GMS_rf-walk_bike';
     case WALL_ART = 'GMS_rf-wall_art';
     case WALL_LAMP = 'GMS_rf-wall_lamp';
     case WALLET = 'GMS_rf-wallet';
@@ -3908,6 +4004,7 @@ enum GMS_rf: string
     case WATCH_ALERT = 'GMS_rf-watch_alert';
     case WATCH_ARROW = 'GMS_rf-watch_arrow';
     case WATCH_ARROW_DOWN = 'GMS_rf-watch_arrow_down';
+    case WATCH_BUTTON = 'GMS_rf-watch_button';
     case WATCH_BUTTON_PRESS = 'GMS_rf-watch_button_press';
     case WATCH_CHECK = 'GMS_rf-watch_check';
     case WATCH_LOCK = 'GMS_rf-watch_lock';
@@ -3921,6 +4018,7 @@ enum GMS_rf: string
     case WATER_DAMAGE = 'GMS_rf-water_damage';
     case WATER_DO = 'GMS_rf-water_do';
     case WATER_DROP = 'GMS_rf-water_drop';
+    case WATER_DROPS = 'GMS_rf-water_drops';
     case WATER_EC = 'GMS_rf-water_ec';
     case WATER_FULL = 'GMS_rf-water_full';
     case WATER_HEATER = 'GMS_rf-water_heater';
@@ -3941,6 +4039,7 @@ enum GMS_rf: string
     case WB_SHADE = 'GMS_rf-wb_shade';
     case WB_SUNNY = 'GMS_rf-wb_sunny';
     case WB_TWILIGHT = 'GMS_rf-wb_twilight';
+    case WB_TWILIGHT_2 = 'GMS_rf-wb_twilight_2';
     case WC = 'GMS_rf-wc';
     case WEATHER_HAIL = 'GMS_rf-weather_hail';
     case WEATHER_MIX = 'GMS_rf-weather_mix';
@@ -3979,6 +4078,7 @@ enum GMS_rf: string
     case WIFI_CALLING_BAR_2 = 'GMS_rf-wifi_calling_bar_2';
     case WIFI_CALLING_BAR_3 = 'GMS_rf-wifi_calling_bar_3';
     case WIFI_CHANNEL = 'GMS_rf-wifi_channel';
+    case WIFI_DEVICE = 'GMS_rf-wifi_device';
     case WIFI_FIND = 'GMS_rf-wifi_find';
     case WIFI_HOME = 'GMS_rf-wifi_home';
     case WIFI_LOCK = 'GMS_rf-wifi_lock';
@@ -4007,6 +4107,7 @@ enum GMS_rf: string
     case WORK_HISTORY = 'GMS_rf-work_history';
     case WORK_UPDATE = 'GMS_rf-work_update';
     case WORKSPACE_PREMIUM = 'GMS_rf-workspace_premium';
+    case WORKSPACE_STUDIO = 'GMS_rf-workspace_studio';
     case WORKSPACES = 'GMS_rf-workspaces';
     case WORKSPACES_OUTLINE = 'GMS_rf-workspaces_outline';
     case WOUNDS_INJURIES = 'GMS_rf-wounds_injuries';
@@ -4021,7 +4122,9 @@ enum GMS_rf: string
     case YOSHOKU = 'GMS_rf-yoshoku';
     case YOUR_TRIPS = 'GMS_rf-your_trips';
     case YOUTUBE_ACTIVITY = 'GMS_rf-youtube_activity';
+    case YOUTUBE_ACTIVITY_2 = 'GMS_rf-youtube_activity_2';
     case YOUTUBE_SEARCHED_FOR = 'GMS_rf-youtube_searched_for';
+    case YOUTUBE_VIDEO = 'GMS_rf-youtube_video';
     case ZONE_PERSON_ALERT = 'GMS_rf-zone_person_alert';
     case ZONE_PERSON_IDLE = 'GMS_rf-zone_person_idle';
     case ZONE_PERSON_URGENT = 'GMS_rf-zone_person_urgent';
